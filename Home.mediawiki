@@ -1,14 +1,3 @@
 Welcome to the RethymIOTes wiki!
 
-[[https://github.com/panverger/RethymIOTes/blob/main/images/1645615125738.jpg|width=300px]]
-[[https://github.com/panverger/RethymIOTes/blob/main/images/1645615125753.jpg|width=300px]]
-[[https://github.com/panverger/RethymIOTes/blob/main/images/1645615125771.jpg|width=300px]]
-[[https://github.com/panverger/RethymIOTes/blob/main/images/1645615125783.jpg|width=300px]]
-[[https://github.com/panverger/RethymIOTes/blob/main/images/1645615125802.jpg|width=300px]]
-[[https://github.com/panverger/RethymIOTes/blob/main/images/1645615125821.jpg|width=300px]]
-[[https://github.com/panverger/RethymIOTes/blob/main/images/IMG_20220223_123647.jpg|width=300px]]
-[[https://github.com/panverger/RethymIOTes/blob/main/images/IMG_20220223_123702.jpg|width=300px]]
-[[https://github.com/panverger/RethymIOTes/blob/main/images/IMG_20220223_123800.jpg|width=300px]]
-[[https://github.com/panverger/RethymIOTes/blob/main/images/IMG_20220223_123820.jpg|width=300px]]
-[[https://github.com/panverger/RethymIOTes/blob/main/images/IMG_20220223_123845.jpg|width=300px]]
-[[https://github.com/panverger/RethymIOTes/blob/main/images/IMG_20220223_123904.jpg|width=300px]]
+
