@@ -1,4 +1,4 @@
 Welcome to the RethymIOTes wiki!
+[[https://github.com/panverger/RethymIOTes/blob/main/images/Rethimiotes-mini.png|width=300px]] 
 
-Rethimiotes-mini.png
 
